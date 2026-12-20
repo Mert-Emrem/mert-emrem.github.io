@@ -1,5 +1,5 @@
 - name: Programming
-  items: Python (NumPy, pytest), MATLAB, C#, Git, GitLab CI, Linux
+  items: Python, MATLAB, C#, Git, continuous integration, Linux
 - name: Flight dynamics
   items: ESA GODOT, GMAT, FreeFlyer, ESA DRAMA, SGP4, SPICE
 - name: Estimation
