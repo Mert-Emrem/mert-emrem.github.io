@@ -5,6 +5,7 @@ url: https://mert-emrem.github.io
 baseurl: ""
 
 # Contact links shown in the footer. Leave a field empty ("") to hide it.
+cv: /files/CV.pdf
 email: mertemrem@gmail.com
 linkedin: https://www.linkedin.com/in/mert-emrem/
 github: https://github.com/Mert-Emrem
