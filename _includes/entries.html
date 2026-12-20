@@ -1,0 +1,28 @@
+{% comment %}
+Renders a list of entries from a _data file. Each entry may have org or title, role or context,
+dates or date, venue, note, bullets and links. Usage: {% include entries.html items=site.data.experience %}
+{% endcomment %}
+{% for entry in include.items %}
+<article class="entry">
+  <div class="entry-head">
+    <h3>{{ entry.org | default: entry.title }}</h3>
+    {% assign when = entry.dates | default: entry.date %}
+    {% if when %}<span class="dates">{{ when }}</span>{% endif %}
+  </div>
+  {% assign sub = entry.role | default: entry.context | default: entry.venue %}
+  {% if sub %}<p class="role">{{ sub }}</p>{% endif %}
+  {% if entry.note %}<p>{{ entry.note | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
+  {% if entry.bullets %}
+  <ul>
+    {% for bullet in entry.bullets %}
+    <li>{{ bullet | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if entry.links %}
+  <p class="links">
+    {% for link in entry.links %}<a href="{{ link.url | relative_url }}">{{ link.text }}</a>{% endfor %}
+  </p>
+  {% endif %}
+</article>
+{% endfor %}

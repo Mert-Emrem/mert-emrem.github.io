@@ -1,0 +1,10 @@
+- name: Programming
+  items: Python (NumPy, pytest), MATLAB, C#, Git, GitLab CI, Linux
+- name: Flight dynamics
+  items: ESA GODOT, GMAT, FreeFlyer, ESA DRAMA, SGP4, SPICE
+- name: Estimation
+  items: Relative orbit determination, least squares, SRIF, UKF, Monte Carlo analysis
+- name: Other tools
+  items: Simulink, Simscape, OpenMCT, Grafana, LaTeX
+- name: Languages
+  items: Turkish (native), English (C2), Italian (C1), German (B1)

@@ -1,0 +1,18 @@
+# Each entry: title, venue, date, note (Markdown), and any number of links.
+- title: "PHAROS-M: A Service-Oriented Mars On-Orbit Servicing Node for Refuelling, Relocation and Maintenance"
+  venue: 77th International Astronautical Congress (IAC), Antalya, Türkiye
+  date: Oct 2026
+  note: Lead and presenting author, paper IAC-26,A3,3A,5. I sized the robotics subsystem around a 7-DoF space manipulator.
+  links:
+    - text: Abstract
+      url: https://iafastro.directory/iac/paper/id/116017/abstract-pdf/IAC-26,A3,3A,5,x116017.brief.pdf
+    - text: Executive summary (PDF)
+      url: /files/PHAROS_M_ExecutiveSummary.pdf
+
+- title: Multidisciplinary Energy-Aware Low-Thrust Transfer for a Martian On-Orbit Servicing Mission
+  venue: 77th International Astronautical Congress (IAC), Antalya, Türkiye
+  date: Oct 2026
+  note: Presenting author, paper IAC-26,C1,6,9.
+  links:
+    - text: Abstract
+      url: https://iafastro.directory/iac/paper/id/116106/abstract-pdf/IAC-26,C1,6,9,x116106.brief.pdf

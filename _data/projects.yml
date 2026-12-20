@@ -1,0 +1,36 @@
+# Academic projects. "context" is the course or setting; links are optional.
+- title: Orbit Determination and Uncertainty Propagation
+  context: Spacecraft Guidance and Navigation, Politecnico di Milano
+  bullets:
+    - Estimated the orbit of the INTEGRAL spacecraft by batch least squares from simulated radar tracking (azimuth, elevation, range) at two ground stations, against an SGP4 ground truth, comparing station geometry and Keplerian against J2 dynamics.
+    - Propagated INTEGRAL's state uncertainty by linear covariance, the unscented transform and Monte Carlo, and compared where each stops describing the true distribution on a highly eccentric orbit.
+    - Built unscented Kalman filters for a LEO CubeSat from GNSS positions and from intermittent image-based position fixes.
+
+- title: Trajectory Optimization
+  context: Spacecraft Guidance and Navigation, Politecnico di Milano
+  bullets:
+    - Solved Lambert problems in the Earth–Moon circular restricted three-body problem by STM-based differential correction and numerical continuation.
+    - Designed a minimum-dust-exposure low-thrust descent around the asteroid Eros with the indirect method (Pontryagin's principle).
+    - Designed a multiple-shooting transfer to a distant prograde orbit for a cislunar space surveillance mission.
+
+- title: CubeSat Simulation and Processor-in-the-Loop Testing
+  context: Space Systems Simulation, Politecnico di Milano
+  bullets:
+    - Developed attitude control in Simulink and tested it processor-in-the-loop on an ESP32.
+    - Modeled the thermal and power subsystems in Simscape and verified them against requirements.
+
+- title: Mission Analysis of an Interplanetary Explorer
+  context: Orbital Mechanics, Politecnico di Milano (group project)
+  bullets:
+    - Conducted a ΔV trade-off study of an interplanetary fly-by mission using heuristic optimization.
+  links:
+    - text: Report (PDF)
+      url: /files/Orbital_Mechanics_Final_Report.pdf
+
+- title: Reverse Engineering of the Mars Reconnaissance Orbiter
+  context: Space Systems Engineering and Operations, Politecnico di Milano (group project)
+  bullets:
+    - Constructed a subsystem-level breakdown of the Mars Reconnaissance Orbiter with a reverse engineering approach.
+  links:
+    - text: Report (PDF)
+      url: /files/MRO_final_report_13.pdf

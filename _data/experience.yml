@@ -1,0 +1,28 @@
+# Experience entries, newest first. Each bullet is Markdown (**bold**, [links](url) work).
+- org: OHB Italia
+  role: System Engineering Internship
+  dates: May 2026 – present
+  bullets:
+    - As MSc thesis work, built the relative orbit determination pipeline for SATURN, a formation of three SAR CubeSats in ASI's ALCOR program, in Python on ESA's GODOT. Details are on the [Work](/work/) page.
+    - Develop the team's internal flight dynamics Python package for GNSS visibility and formation analysis.
+
+- org: PoliSpace (Politecnico di Milano)
+  role: Orbit Analysis Division Leader, 6S CubeSat Mission Analysis Team
+  dates: Oct 2024 – Sept 2026
+  bullets:
+    - Led a team of five on orbit analysis for the 6S CubeSat, covering lifetime, visibility and eclipses, using GMAT, ESA DRAMA and MATLAB.
+    - Built a Python pipeline around ESA DRAMA/OSCAR to sweep orbital lifetime over altitude, inclination and launch date, checking compliance with ECSS space debris mitigation requirements. The results informed a late Phase C design review.
+
+- org: Scientific and Technological Research Council of Türkiye (TÜBİTAK)
+  role: Intern Researcher
+  dates: Nov 2023 – Feb 2024
+  bullets:
+    - Built finite element validation models for additively manufactured titanium implants using LS-DYNA.
+    - Awarded a fellowship under TÜBİTAK 2247-C STAR, a competitive national scholarship program.
+
+- org: Kansai Altan, Process Laboratory
+  role: Project Engineer
+  dates: Aug 2022 – Dec 2022
+  bullets:
+    - Built and documented CFD validation studies of laboratory experiments using ANSYS Fluent.
+    - Provided the quantitative case for upgrading to a newer generation of mixing impellers.

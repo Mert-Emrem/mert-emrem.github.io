@@ -1,0 +1,11 @@
+<svg class="orbits" viewBox="0 0 800 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+  <g fill="none" stroke="currentColor" stroke-width="1">
+    <ellipse cx="620" cy="150" rx="70" ry="70"/>
+    <ellipse cx="620" cy="150" rx="150" ry="62" transform="rotate(-18 620 150)"/>
+    <ellipse cx="620" cy="150" rx="230" ry="95" transform="rotate(-18 620 150)"/>
+    <ellipse cx="620" cy="150" rx="320" ry="135" transform="rotate(-18 620 150)" stroke-dasharray="3 6"/>
+  </g>
+  <circle cx="620" cy="150" r="22" fill="currentColor" opacity="0.5"/>
+  <circle cx="474" cy="198" r="3.5" fill="currentColor"/>
+  <circle cx="486" cy="190" r="3.5" fill="currentColor"/>
+</svg>
