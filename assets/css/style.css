@@ -102,8 +102,6 @@ h2 {
 
 .xkcd { margin: 2rem 0 0; text-align: center; }
 .xkcd img { max-width: 100%; height: auto; }
-.xkcd figcaption { margin-top: 0.4rem; font-size: 0.8rem; color: var(--muted); }
-.xkcd figcaption a { color: var(--muted); }
 
 @media (max-width: 560px) {
   .entry-head { flex-direction: column; gap: 0; }
